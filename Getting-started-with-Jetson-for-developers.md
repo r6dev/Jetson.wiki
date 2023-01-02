@@ -224,11 +224,39 @@ Registeres and returns a terminal font depending on the system, just for aesthet
 `public` `Font`
 Returns createTerminalFont(12)
 ### _createMonoFont(float size)_
+`public` `Font`
 Returns JetBrainsMono font if on Windows; createTerminalFont() otherwise
 ### _createMonoFont()_
+`public` `Font`
+Returns createMonoFont(12)
+### _getIcon(String, iconName, short iconSize, int imageScaling)_
+Returns an icon from RESOURCE_FOLDER with the inputted iconName and all other parameters
 
 # JetReader
 `public` `class`
 ## Methods
 ### _readFile(File file)_
 Reads and returns contents of inputted file
+
+# JetSbGen
+`public` `class`
+## Methods
+### _createDummy(File dir, File sandbox, File alwaysIgnore)_
+`public` `static` `boolean`
+Creates a dummy version of inputted dir and stores it as the file sandbox. Returns true if successful; false otherwise
+
+# JetViewer
+`public` `class`
+## Methods
+### _view(File file)_
+`public` `static` `boolean`
+System-independently views inputted file externally. Returns true if successful; false otherwise
+
+# JetWriter
+`public` `class`
+## Methods
+### _write(File file, String data, boolean takeNewLineSyntax)_
+`public` `static` `boolean`
+Writes data to file. If takeNewLineSyntax is true: it will properly use \n for new lines; will ignore it otherwise. Returns true if it successfully wrote to the inputted file; false otherwise
+### _write(File file, String data)_
+Returns write(file, data, false)
