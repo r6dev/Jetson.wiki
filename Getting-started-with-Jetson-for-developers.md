@@ -50,10 +50,10 @@ A bundle of Jetson utilities in the form of a file manager.
 ## Methods
 ### _Jetson()_
 `public`
-Creates a new JFrame with all Jetson UI, no commands initialized.
+Creates a new Jetson() GUI with no commands initialized
 ### _initialize()_
 `public` `static` `void`
-Returns a new Jetson() with all commands initialized.
+Returns a new Jetson() with all commands initialized
 ### _listFiles(File[] directoryFiles)_
 `public` `void`
 Lists inputted files in listPanel
@@ -62,7 +62,7 @@ Lists inputted files in listPanel
 Refreshes listPanel
 ### _clearList()_
 `public` `void`
-Wipes listPanel of any listings.
+Wipes listPanel of any listings
 ### _wipe()_
 `public` `void`
 Wipes Jetson() of all components
