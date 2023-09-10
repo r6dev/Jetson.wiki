@@ -250,7 +250,7 @@ Creates a dummy version of inputted dir and stores it as the file sandbox. Retur
 ## Methods
 ### _view(File file)_
 `public` `static` `boolean`
-System-independently views inputted file externally. Returns true if successful; false otherwise
+System-independently views inputted file externally. Returns true, if successful; false otherwise
 
 # JetWriter
 `public` `class`
@@ -260,3 +260,10 @@ System-independently views inputted file externally. Returns true if successful;
 Writes data to file. If takeNewLineSyntax is true: it will properly use \n for new lines; will ignore it otherwise. Returns true if it successfully wrote to the inputted file; false otherwise
 ### _write(File file, String data)_
 Returns write(file, data, false)
+
+# JetEraser
+`public` `class`
+## Methods
+### _erase(File target)_
+`public` `static` `boolean`
+Does a sophisticated deletion of any directory or file inputted. Returns true, if successful; false otherwise
